@@ -1,0 +1,7 @@
+interface:
+  display_name: "Perfect Feishu Doc"
+  short_description: "Create polished editable Feishu diagrams"
+  default_prompt: "Use $perfect-feishu-doc to draw a polished editable diagram in a Feishu document."
+
+policy:
+  allow_implicit_invocation: true
